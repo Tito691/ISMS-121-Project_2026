@@ -1,0 +1,59 @@
+h1{
+    font-size: 40px;
+}
+
+.established{
+    font-style:italic
+}
+
+.menu{
+    background-color: burlywood;
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 20px;
+    max-width: 500px;
+}
+.price{
+    text-align: center;
+    width: 25%
+}
+.dessert, .flavor{
+    text-align: center;
+    width: 75%
+}
+.item p {
+    display: inline-block;
+}
+
+img {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: -23px;
+}
+body{
+    background-image: url(https://unsplash.com/photos/a-cup-of-coffee-sitting-on-top-of-a-pile-of-coffee-beans-8blVdQB0hoI);
+    font-family: sans-serif;
+}
+
+a {
+    color: black;
+}
+a:hover {
+    color: white;
+}
+a:visited {
+    color: red;
+}  
+a:active {
+    color: blue;
+}
+/*
+Center the footer
+*/
+footer{
+    text-align:center;
+    font-size: 12px;
+    padding: 20px;
+}
